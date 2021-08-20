@@ -26,8 +26,8 @@ In MocapForAll,
 - turn off "Settings > Data export > VMT protocol > Send tracking points> As relative position to HMD"
 - turn on "Settings > Data export > VMT protocol > Send tracking points> Tracking points to be sent"
 - turn on "Settings > General > Capture hand" if you want to capture finger movements.
-- enter the IP address of destination PC in "Settings > Data export > destination IP address for VMT and VMC"
-- enter the same port number as the receiver plugin in "Settings > Data export > VMT protocol > Send tracking points"
+- enter the same IP address as the receiver pluginC in "Settings > Data export > destination IP address for VMT and VMC"
+- enter the same port as the receiver plugin in "Settings > Data export > VMT protocol > Send tracking points"
 >![image](https://user-images.githubusercontent.com/89242761/130207432-6f498049-202f-4b0d-8d9b-fb99ad60ad5e.png)
 
 # Example2: Animate MetaHuman
