@@ -37,7 +37,7 @@ Click Play in receiver project and Start Capture in MocapForAll.
 
 # Example2: Animate MetaHuman
 ## Settings in MocapForAll
-Select other than "VRM runtime load" in "Settings > General > Character".
+Select **other than** "VRM runtime load" in "Settings > General > Character".
 Other settings are the same as [Example1](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/How-to-use/_edit#settings-in-mocapforall).
 
 ## Import MetaHuman
@@ -94,7 +94,7 @@ Press space to replay the animation.
 
 # Example3: Animate VRM
 ## Settings in MocapForAll
-Select "VRM runtime load" in "Settings > General > Character".
+Select **"VRM runtime load"** in "Settings > General > Character".
 Other settings are the same as [Example1](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/How-to-use/_edit#settings-in-mocapforall).
 
 ## Install VRM4U
