@@ -69,18 +69,23 @@ Click Play and the red circle in Take Recorder window.
 The animation will be created at "Content > Cinematics > Takes > YYYY-MM-DD > Scene_n_nn_Subscenes > Animation"
 >![image](https://user-images.githubusercontent.com/89242761/130311907-682a75ac-dc9c-4794-b71d-12dc2ea6d953.png)
 
-## Play animation by Sequencer
+## Replay animation by Sequencer
 Place the BP_YourMetaHuman in the level.
 >![image](https://user-images.githubusercontent.com/89242761/130312083-4e79c091-2178-411c-9a96-12395cb7ef4b.png)
 
 Add Level Sequence.
->![image](https://user-images.githubusercontent.com/89242761/130312041-4c793858-1e63-44a6-a31b-b3a601fe99ed.png)
+>![image](https://user-images.githubusercontent.com/89242761/130312183-4e78d19e-7e55-4406-aa6c-a46ed771331c.png)
 
 Add track for the MetaHuman.
 >![image](https://user-images.githubusercontent.com/89242761/130312099-a3bc4342-afd8-4a06-9dd0-8f4b0a71bc82.png)
 
 Add track for the animation under "Body" of the MetaHuman.
 >![image](https://user-images.githubusercontent.com/89242761/130312124-89c755e8-71ff-4026-af2c-403fcabf994a.png)
+
+Delete MetaHuman_ControlRig from track.
+>![image](https://user-images.githubusercontent.com/89242761/130312451-0daf59dc-4e49-4f71-bf13-63cfe4a3808e.png)
+
+Press space to replay the animation.
 
 # Example3: Animate VRM
 ## Install VRM4U
