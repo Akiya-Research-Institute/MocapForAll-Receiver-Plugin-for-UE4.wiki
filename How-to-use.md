@@ -7,7 +7,7 @@ Go [release page](https://github.com/Akiya-Research-Institute/MocapForAll-Receiv
 Unzip it and double click the .uproject file.
 >![image](https://user-images.githubusercontent.com/89242761/130203597-8377b555-d603-4493-a450-0847ea7165ef.png)
 
-Click "Yes" if you are not using VRM. If you want to use VRM, see [Install VRM4U](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/How-to-use#install-vrm4u) section.
+Click "Yes" if you are not using VRM. If you want to use VRM, see [Install VRM4U](#install-vrm4u) section.
 >![image](https://user-images.githubusercontent.com/89242761/130204088-538d732e-f465-4657-aa9c-3c5291ab1243.png)
 
 # Example1: Receive transforms
