@@ -36,9 +36,14 @@ In MocapForAll,
 Click Play in receiver project and Start Capture in MocapForAll.
 
 # Example2: Animate MetaHuman
+## Settings in MocapForAll
+Select other than "VRM runtime load" in "Settings > General > Character".
+Other settings are the same as [Example1](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/How-to-use/_edit#settings-in-mocapforall).
+
 ## Import MetaHuman
 Export your [MetaHuman](https://www.unrealengine.com/metahuman-creator) from [Quixel Bridge](https://quixel.com/bridge)
 >![image](https://user-images.githubusercontent.com/89242761/130311210-4ec3308d-ab57-4f35-ac10-b655c1653918.png)
+
 ## Setup BP
 Create a new BP.
 >![image](https://user-images.githubusercontent.com/89242761/130311285-191b9423-9f07-4a1d-9c43-3645bbfe9d94.png)
@@ -55,7 +60,7 @@ Select the preview mesh of the MetaHuman which has the same sex, size and weight
 Then, compile and save the BP.
 
 ## Record animation by Take Recorder
-Place the BP in the level. 
+Place the new BP in the level. 
 Select the Floor and the new BP. Reset their positions to (0,0,0).
 >![image](https://user-images.githubusercontent.com/89242761/130311690-684126f9-4d7a-4455-bd5e-010adab424e8.png)
 
@@ -76,7 +81,7 @@ Place the BP_YourMetaHuman in the level.
 Add Level Sequence.
 >![image](https://user-images.githubusercontent.com/89242761/130312183-4e78d19e-7e55-4406-aa6c-a46ed771331c.png)
 
-Add track for the MetaHuman.
+Add track for the BP_YourMetaHuman.
 >![image](https://user-images.githubusercontent.com/89242761/130312099-a3bc4342-afd8-4a06-9dd0-8f4b0a71bc82.png)
 
 Add track for the animation under "Body" of the MetaHuman.
@@ -88,7 +93,38 @@ Delete MetaHuman_ControlRig from track.
 Press space to replay the animation.
 
 # Example3: Animate VRM
+## Settings in MocapForAll
+Select "VRM runtime load" in "Settings > General > Character".
+Other settings are the same as [Example1](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/How-to-use/_edit#settings-in-mocapforall).
+
 ## Install VRM4U
+Follow the [quick start guide of VRM4U] (https://translate.google.com/translate?um=1&ie=UTF-8&hl=ja&client=tw-ob&sl=ja&tl=en&u=https%3A%2F%2Fruyo.github.io%2FVRM4U%2F)
+
 ## Setup BP
+Create a new BP.
+>![image](https://user-images.githubusercontent.com/89242761/130311285-191b9423-9f07-4a1d-9c43-3645bbfe9d94.png)
+
+Select BP_TrackerToControlRig_VRM as parent class.
+>![image](https://user-images.githubusercontent.com/89242761/130312651-59c667d8-3ece-478b-bc45-eb81fdcf7d59.png)
+
+Open the new BP, click "Class default", then select your VRM's asset list in "Details > VRM > VRM Asset List".
+>![image](https://user-images.githubusercontent.com/89242761/130312929-47eb6954-b59e-4ccb-b1fc-b7acd0e94328.png)
+Then, compile and save the BP.
+
 ## Record animation by Take Recorder
-## Play animation by Sequencer
+Same as [Example2]()
+
+## Replay animation by Sequencer
+Place your VRM's skeletal mesh in the level.
+>![image](https://user-images.githubusercontent.com/89242761/130313167-f415ed60-4499-47c4-aedb-3252b0454a18.png)
+
+Add Level Sequence.
+>![image](https://user-images.githubusercontent.com/89242761/130312183-4e78d19e-7e55-4406-aa6c-a46ed771331c.png)
+
+Add track for the SK_YourVrmModel.
+>![image](https://user-images.githubusercontent.com/89242761/130313228-b7b8f93f-3a03-4331-9fec-31069fb38520.png)
+
+Add the animation.
+>![image](https://user-images.githubusercontent.com/89242761/130313250-cbbc59c0-0126-40d7-9577-75c032c84c5d.png)
+
+Press space to replay the animation.
