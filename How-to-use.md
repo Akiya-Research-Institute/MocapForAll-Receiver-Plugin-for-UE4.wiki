@@ -15,11 +15,13 @@ Click "Yes" if you are not using VRM. If you want to use VRM, see [Install VRM4U
 ### Show plugin contents and open sample map
 Turn on "Content Browser > View Options > Show Plugin Content" and open "Content Browser > MocapForAllReceiver Content > Map > Sample1_TransformCubes"
 >![image](https://user-images.githubusercontent.com/89242761/130206671-087d5484-ea3f-4fed-920f-de10fc4fe7db.png)
+
 ### Settings
 Select "World Outliner > BP_Sample1_TransformCubes" and select "Details > OscReceiverComponent (Inherited)". Then edit the following variables:
 - OSC Server IP Address: If MocapForAll is running on the same PC, 127.0.0.1. If MocapForAll is running on other PC, put the IP address of the PC which runs the receiver plugin.
 - OSC Server Port: A port number which is not used by other apps.
 ![image](https://user-images.githubusercontent.com/89242761/130210738-4726b4ac-9ed6-43b6-a8e7-5f81c97533ab.png)
+
 ## Settings in MocapForAll
 In MocapForAll,
 - turn on "Settings > Data export > VMT protocol > Send tracking points"
@@ -30,11 +32,56 @@ In MocapForAll,
 - enter the same port as the receiver plugin in "Settings > Data export > VMT protocol > Send tracking points"
 >![image](https://user-images.githubusercontent.com/89242761/130207432-6f498049-202f-4b0d-8d9b-fb99ad60ad5e.png)
 
+## Run
+Click Play in receiver project and Start Capture in MocapForAll.
+
 # Example2: Animate MetaHuman
 ## Import MetaHuman
+Export your [MetaHuman](https://www.unrealengine.com/metahuman-creator) from [Quixel Bridge](https://quixel.com/bridge)
+>![image](https://user-images.githubusercontent.com/89242761/130311210-4ec3308d-ab57-4f35-ac10-b655c1653918.png)
 ## Setup BP
+Create a new BP.
+>![image](https://user-images.githubusercontent.com/89242761/130311285-191b9423-9f07-4a1d-9c43-3645bbfe9d94.png)
+
+Select BP_TrackerToControlRig as parent class.
+>![image](https://user-images.githubusercontent.com/89242761/130311324-ece4eab2-b464-4f42-a3b3-daf43a8d3bf9.png)
+
+Open the new BP and add skeletal mesh component.
+>![image](https://user-images.githubusercontent.com/89242761/130311563-3e36f9a6-6c4b-4c9c-a1f2-68206e2d8a8c.png)
+
+Select the preview mesh of the MetaHuman which has the same sex, size and weight as the imported MetaHuman.
+>![image](https://user-images.githubusercontent.com/89242761/130311596-1c38432a-0a07-4f26-9490-359202fab73d.png)
+
+Then, compile and save the BP.
+
 ## Record animation by Take Recorder
+Place the BP in the level. 
+Select the Floor and the new BP. Reset their positions to (0,0,0).
+>![image](https://user-images.githubusercontent.com/89242761/130311690-684126f9-4d7a-4455-bd5e-010adab424e8.png)
+
+Select "Window > Cinematics > Take Recorder"
+>![image](https://user-images.githubusercontent.com/89242761/130311799-664acd24-be44-4841-a568-051d866ca194.png)
+
+Select "Take Recorder > Source > From Actor > NewBlueprint"
+>![image](https://user-images.githubusercontent.com/89242761/130311812-a0822dc4-7c7a-4bc3-9e08-d6767745a338.png)
+
+Click Play and the red circle in Take Recorder window.
+The animation will be created at "Content > Cinematics > Takes > YYYY-MM-DD > Scene_n_nn_Subscenes > Animation"
+>![image](https://user-images.githubusercontent.com/89242761/130311907-682a75ac-dc9c-4794-b71d-12dc2ea6d953.png)
+
 ## Play animation by Sequencer
+Place the BP_YourMetaHuman in the level.
+>![image](https://user-images.githubusercontent.com/89242761/130312083-4e79c091-2178-411c-9a96-12395cb7ef4b.png)
+
+Add Level Sequence.
+>![image](https://user-images.githubusercontent.com/89242761/130312041-4c793858-1e63-44a6-a31b-b3a601fe99ed.png)
+
+Add track for the MetaHuman.
+>![image](https://user-images.githubusercontent.com/89242761/130312099-a3bc4342-afd8-4a06-9dd0-8f4b0a71bc82.png)
+
+Add track for the animation under "Body" of the MetaHuman.
+>![image](https://user-images.githubusercontent.com/89242761/130312124-89c755e8-71ff-4026-af2c-403fcabf994a.png)
+
 # Example3: Animate VRM
 ## Install VRM4U
 ## Setup BP
