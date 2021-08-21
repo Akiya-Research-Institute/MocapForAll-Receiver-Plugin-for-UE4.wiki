@@ -38,7 +38,7 @@ Click Play in receiver project and Start Capture in MocapForAll.
 # Example2: Animate MetaHuman
 ## Settings in MocapForAll
 Select **other than** "VRM runtime load" in "Settings > General > Character".
-Other settings are the same as [Example1](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/How-to-use/_edit#settings-in-mocapforall).
+Other settings are the same as [Example1](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/How-to-use#settings-in-mocapforall).
 
 ## Import MetaHuman
 Export your [MetaHuman](https://www.unrealengine.com/metahuman-creator) from [Quixel Bridge](https://quixel.com/bridge)
@@ -95,7 +95,7 @@ Press space to replay the animation.
 # Example3: Animate VRM
 ## Settings in MocapForAll
 Select **"VRM runtime load"** in "Settings > General > Character".
-Other settings are the same as [Example1](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/How-to-use/_edit#settings-in-mocapforall).
+Other settings are the same as [Example1](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/How-to-use#settings-in-mocapforall).
 
 ## Install VRM4U
 Follow the [quick start guide of VRM4U] (https://translate.google.com/translate?um=1&ie=UTF-8&hl=ja&client=tw-ob&sl=ja&tl=en&u=https%3A%2F%2Fruyo.github.io%2FVRM4U%2F)
