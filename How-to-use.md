@@ -112,7 +112,7 @@ Open the new BP, click "Class default", then select your VRM's asset list in "De
 Then, compile and save the BP.
 
 ## Record animation by Take Recorder
-Same as [Example2]()
+Same as [Example2](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/How-to-use#record-animation-by-take-recorder)
 
 ## Replay animation by Sequencer
 Place your VRM's skeletal mesh in the level.
