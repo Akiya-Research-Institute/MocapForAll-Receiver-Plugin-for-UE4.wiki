@@ -36,15 +36,15 @@ In MocapForAll,
 Click Play in receiver project and Start Capture in MocapForAll.
 
 # Example2: Animate MetaHuman
-## Settings in MocapForAll
+## Settings in MocapForAll _
 Select **other than** "VRM runtime load" in "Settings > General > Character".
-Other settings are the same as [Example1](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/How-to-use#settings-in-mocapforall).
+Other settings are the same as [Example1](#settings-in-mocapforall).
 
 ## Import MetaHuman
 Export your [MetaHuman](https://www.unrealengine.com/metahuman-creator) from [Quixel Bridge](https://quixel.com/bridge)
 >![image](https://user-images.githubusercontent.com/89242761/130311210-4ec3308d-ab57-4f35-ac10-b655c1653918.png)
 
-## Setup BP
+## Setup BP for MetaHuman
 Create a new BP.
 >![image](https://user-images.githubusercontent.com/89242761/130311285-191b9423-9f07-4a1d-9c43-3645bbfe9d94.png)
 
@@ -59,7 +59,7 @@ Select the preview mesh of the MetaHuman which has the same sex, size and weight
 
 Then, compile and save the BP.
 
-## Record animation by Take Recorder
+## Record animation of MetaHuman by Take Recorder
 Place the new BP in the level. 
 Select the Floor and the new BP. Reset their positions to (0,0,0).
 >![image](https://user-images.githubusercontent.com/89242761/130311690-684126f9-4d7a-4455-bd5e-010adab424e8.png)
@@ -74,7 +74,7 @@ Click Play and the red circle in Take Recorder window.
 The animation will be created at "Content > Cinematics > Takes > YYYY-MM-DD > Scene_n_nn_Subscenes > Animation"
 >![image](https://user-images.githubusercontent.com/89242761/130311907-682a75ac-dc9c-4794-b71d-12dc2ea6d953.png)
 
-## Replay animation by Sequencer
+## Replay animation of MetaHuman by Sequencer
 Place the BP_YourMetaHuman in the level.
 >![image](https://user-images.githubusercontent.com/89242761/130312083-4e79c091-2178-411c-9a96-12395cb7ef4b.png)
 
@@ -93,14 +93,14 @@ Delete MetaHuman_ControlRig from track.
 Press space to replay the animation.
 
 # Example3: Animate VRM
-## Settings in MocapForAll
+## Settings in MocapForAll __
 Select **"VRM runtime load"** in "Settings > General > Character".
-Other settings are the same as [Example1](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/How-to-use#settings-in-mocapforall).
+Other settings are the same as [Example1](#settings-in-mocapforall).
 
 ## Install VRM4U
 Follow the [quick start guide of VRM4U] (https://translate.google.com/translate?um=1&ie=UTF-8&hl=ja&client=tw-ob&sl=ja&tl=en&u=https%3A%2F%2Fruyo.github.io%2FVRM4U%2F)
 
-## Setup BP
+## Setup BP for VRM
 Create a new BP.
 >![image](https://user-images.githubusercontent.com/89242761/130311285-191b9423-9f07-4a1d-9c43-3645bbfe9d94.png)
 
@@ -111,10 +111,10 @@ Open the new BP, click "Class default", then select your VRM's asset list in "De
 >![image](https://user-images.githubusercontent.com/89242761/130312929-47eb6954-b59e-4ccb-b1fc-b7acd0e94328.png)
 Then, compile and save the BP.
 
-## Record animation by Take Recorder
-Same as [Example2](https://github.com/Akiya-Research-Institute/MocapForAll-Receiver-Plugin-for-UE4/wiki/How-to-use#record-animation-by-take-recorder)
+## Record animation of VRM by Take Recorder
+Same as [Example2](#record-animation-by-take-recorder)
 
-## Replay animation by Sequencer
+## Replay animation of VRM by Sequencer
 Place your VRM's skeletal mesh in the level.
 >![image](https://user-images.githubusercontent.com/89242761/130313167-f415ed60-4499-47c4-aedb-3252b0454a18.png)
 
