@@ -122,7 +122,7 @@ Select **"VRM runtime load"** in "Settings > General > Character".
 Other settings are the same as [Example1](#settings-in-mocapforall).
 
 ## Install VRM4U
-Follow the [quick start guide of VRM4U] (https://translate.google.com/translate?um=1&ie=UTF-8&hl=ja&client=tw-ob&sl=ja&tl=en&u=https%3A%2F%2Fruyo.github.io%2FVRM4U%2F)
+Follow the [quick start guide of VRM4U](https://translate.google.com/translate?um=1&ie=UTF-8&hl=ja&client=tw-ob&sl=ja&tl=en&u=https%3A%2F%2Fruyo.github.io%2FVRM4U%2F)
 
 ## Setup BP for VRM
 Create a new BP.
