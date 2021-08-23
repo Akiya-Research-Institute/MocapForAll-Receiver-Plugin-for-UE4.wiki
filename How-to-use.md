@@ -81,6 +81,9 @@ Open the new BP and add skeletal mesh component.
 Select the preview mesh of the MetaHuman which has the same sex, size and weight as the imported MetaHuman.
 >![image](https://user-images.githubusercontent.com/89242761/130311596-1c38432a-0a07-4f26-9490-359202fab73d.png)
 
+Select "Components > VmtReceiverForControlRigComponent (Inherited)", then set values of "Details > Mocap for all"の"OSC Server IP Address" and "OSC Server Port" as in the same manner as [Example1](#Settings).
+>![image](https://user-images.githubusercontent.com/89242761/130405698-7ffcabe8-e8cc-41de-bbde-d9e72b629110.png)
+
 Then, compile and save the BP.
 
 ## Record animation of MetaHuman by Take Recorder
@@ -133,6 +136,10 @@ Select BP_TrackerToControlRig_VRM as parent class.
 
 Open the new BP, click "Class default", then select your VRM's asset list in "Details > VRM > VRM Asset List".
 >![image](https://user-images.githubusercontent.com/89242761/130312929-47eb6954-b59e-4ccb-b1fc-b7acd0e94328.png)
+
+Select "Components > VmtReceiverComponent (Inherited)", then set values of "Details > Mocap for all"の"OSC Server IP Address" and "OSC Server Port" as in the same manner as [Example1](#Settings).
+>![image](https://user-images.githubusercontent.com/89242761/130406761-afdaf056-443e-46ea-ab01-8be7d5c0cf36.png)
+
 Then, compile and save the BP.
 
 ## Record animation of VRM by Take Recorder
