@@ -55,7 +55,7 @@ In MocapForAll,
 - turn off "Settings > Data export > VMT protocol > Send tracking points> As relative position to HMD"
 - turn on "Settings > Data export > VMT protocol > Send tracking points> Tracking points to be sent"
 - turn on "Settings > General > Capture hand" if you want to capture finger movements.
-- enter the same IP address as the receiver pluginC in "Settings > Data export > destination IP address for VMT and VMC"
+- enter the same IP address as the receiver plugin in "Settings > Data export > destination IP address for VMT and VMC"
 - enter the same port as the receiver plugin in "Settings > Data export > VMT protocol > Send tracking points"
 >![image](https://user-images.githubusercontent.com/89242761/130207432-6f498049-202f-4b0d-8d9b-fb99ad60ad5e.png)
 
@@ -64,7 +64,7 @@ Click Play in receiver project and Start Capture in MocapForAll.
 
 # Example2: Animate MetaHuman
 ## Settings in MocapForAll _
-Select **other than** "VRM runtime load" in "Settings > General > Character".
+In "Settings > General > Character", select the MetaHuman which has the same sex, size and weight as the MetaHuman you want to animate.
 Other settings are the same as [Example1](#settings-in-mocapforall).
 
 ## Import MetaHuman
